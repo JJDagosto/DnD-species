@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Eagle+Lake&display=swap');
+
+.species-card {
+    width: 100%;
+    max-width: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #222;
+    color: rgb(216, 187, 25);
+    box-shadow: 0 4px 12px rgba(0,0,0,.3);
+    transition: transform .2s ease;
+    aspect-ratio: 2 / 2.5;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+}
+
+
+
+.species-card:hover {
+    transform: translateY(-5px);
+
+    transform:scale(1.05);
+}
+
+.species-front{
+    background-image: url('../images/galaxy.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.species-card:hover .species-front{
+
+    filter: blur(6px) brightness(.35);
+
+    transform:scale(1.05);
+}
+.species-card:hover .species-back{
+
+     opacity:1;
+    transform:translateY(0);
+    opacity:1;
+}
+
+.species-card-image {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    display: block;
+    margin-top: auto;
+    
+
+ mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 20%,
+        black 100%
+    );
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 20%,
+        black 100%
+    );
+
+}
+
+.species-card-title {
+    margin: 0;
+    padding: 16px;
+    text-align: center;
+    font-size: 2rem;
+    text-decoration: none;
+    color: inherit;
+    font-family: 'Eagle Lake', cursive;
+}
+
+.species-back{
+
+    position:absolute;
+    inset:0;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:white;
+
+    opacity:0;
+
+    opacity:0;
+    transform:translateY(20px);
+    transition:.35s;
+
+    z-index:2;
+}

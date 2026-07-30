@@ -1,0 +1,1304 @@
+[
+    {
+        "nombre": "Aasimar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/408/340/340/638607447895916115.png",
+        "descripcion": "Aasimar are mortals who carry a spark of the Upper Planes within their souls.",
+        "traits": "Celestial Resistance, Darkvision, Healing Hands, Light Bearer, Celestial Revelation"
+    },
+    {
+        "nombre": "Dragonborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/435/340/340/638607448651696917.png",
+        "descripcion": "The ancestors of dragonborn hatched from the eggs of chromatic and metallic dragons.",
+        "traits": "Dragon Ancestry, Breath Weapon, Damage Resistance, Darkvision, Draconic Flight"
+    },
+    {
+        "nombre": "Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/451/340/340/638607448980217343.png",
+        "descripcion": "Dwarves were raised from the earth in the elder days by a deity of the forge.",
+        "traits": "Darkvision, Dwarven Resilience, Dwarven Toughness, Stonecunning"
+    },
+    {
+        "nombre": "Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/469/340/340/638607449397487719.png",
+        "descripcion": "The elves’ curiosity led many of them to explore other planes of existence.",
+        "traits": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Gnome",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/482/340/340/638607449736508079.png",
+        "descripcion": "Gnomes are magical folk created by gods of invention, illusions, and life underground.",
+        "traits": "Darkvision, Gnomish Cunning, Gnomish Lineage"
+    },
+    {
+        "nombre": "Goliath",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/490/340/340/638607450043098406.png",
+        "descripcion": "Goliaths are distant descendants of giants and seek heights above those reached by their ancestors.",
+        "traits": "Giant Ancestry, Large Form, Powerful Build"
+    },
+    {
+        "nombre": "Halfling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/520/340/340/638607450551607741.png",
+        "descripcion": "Halflings possess a brave and adventurous spirit that leads them on journeys of discovery.",
+        "traits": "Brave, Halfling Nimbleness, Luck, Naturally Stealthy"
+    },
+    {
+        "nombre": "Human",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/545/340/340/638607451217645102.png",
+        "descripcion": "Found throughout the multiverse, humans are as varied as they are numerous.",
+        "traits": "Resourceful, Skillful, Versatile"
+    },
+    {
+        "nombre": "Orc",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/567/340/340/638607451596983406.png",
+        "descripcion": "Orcs are equipped with gifts to help them wander great plains, vast caverns, and churning seas.",
+        "traits": "Adrenaline Rush, Darkvision, Relentless Endurance"
+    },
+    {
+        "nombre": "Tiefling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43940/586/340/340/638607451956352471.png",
+        "descripcion": "Tieflings are either born in the Lower Planes or have fiendish ancestors who originated there.",
+        "traits": "Darkvision, Fiendish Legacy, Otherworldly Presence"
+    },
+    {
+        "nombre": "Dhampir",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56970/975/340/340/639160147726316096.png",
+        "descripcion": "Dhampirs are living people who possess vampiric prowess but are cursed with macabre hunger.",
+        "traits": "Darkvision, Spider Climb, Trace of Undeath, Vampiric Bite"
+    },
+    {
+        "nombre": "Hexblood",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56892/802/340/340/639156777330481834.png",
+        "descripcion": "Hexbloods are individuals infused with fey magic as a result of eldritch energy or mysterious witchcraft.",
+        "traits": "Fey, Darkvision, Eerie Token, Distant Message, Remote Viewing"
+    },
+    {
+        "nombre": "Lupin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56892/806/340/340/639156777334849929.png",
+        "descripcion": "Lupins often arise from encounters with werewolves in which the curse of lycanthropy didn’t fully take hold.",
+        "traits": "Darkvision, Feral Pounce, Howl, Werewolf Instincts"
+    },
+    {
+        "nombre": "Reborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56892/810/340/340/639156777339378231.png",
+        "descripcion": "Reborn are individuals who have died yet inexplicably still live.",
+        "traits": "Escaped Death, Everlasting, Knowledge from a Past Life, Strange Endurance"
+    },
+    {
+        "nombre": "Boggart",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/832/340/340/638989936711639715.png",
+        "descripcion": "Boggarts are Small, squat goblinoids found in the realm of Lorwyn-Shadowmoor.",
+        "traits": "Goblinoid, Darkvision, Fey Ancestry, Fury of the Small, Nimble Escape"
+    },
+    {
+        "nombre": "Faerie",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/836/340/340/638989936715071699.png",
+        "descripcion": "Faeries possess innate magic, which many use to play pranks.",
+        "traits": "Fey, Faerie Magic, Flight"
+    },
+    {
+        "nombre": "Flamekin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/839/340/340/638989936718818681.png",
+        "descripcion": "Flamekin feel a strong connection to the natural world.",
+        "traits": "Darkvision, Fire Resistance, Reach to the Blaze"
+    },
+    {
+        "nombre": "Kithkin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/842/340/340/638989936722559821.png",
+        "descripcion": "Most kithkin are linked by an empathic web that lets them sense the feelings of nearby kithkin, trusting each other implicitly.",
+        "traits": "Brave, Kithkin Nimbleness, Luck, Naturally Stealthy"
+    },
+    {
+        "nombre": "Lorwyn Changeling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/845/340/340/638989936726771946.png",
+        "descripcion": "Charismatic shapeshifters able to crudely mimic the forms of creatures and plants.",
+        "traits": "Shape Self, Darkvision, Delightful Imitator, Unpredictable Movement"
+    },
+    {
+        "nombre": "Lorwyn-Shadowmoor Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/848/340/340/638989936729893567.png",
+        "descripcion": "Elves value and protect beauty above all, though what any given elf deems beautiful can seem arbitrary.\nLorwyn-",
+        "traits": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Rimekin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52848/851/340/340/638989936733950032.png",
+        "descripcion": "Rimekin were flamekin that approached their problems with cold logic and rejected reactionary responses.",
+        "traits": "Cold Fire Magic, Cold Resistance, Darkvision"
+    },
+    {
+        "nombre": "Changeling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52994/765/340/340/638996059003032033.png",
+        "descripcion": "With ever-changing appearances, changelings reside in many societies undetected.",
+        "traits": "Fey, Changeling Instincts, Shape-Shifter"
+    },
+    {
+        "nombre": "Kalashtar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52994/768/340/340/638996059008181029.png",
+        "descripcion": "Kalashtar are created from the union of humanity and renegade spirits called quori from the plane of dreams.",
+        "traits": "Aberration, Dual Mind, Mental Discipline, Mindlink, Severed from Dreams"
+    },
+    {
+        "nombre": "Khoravar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52994/772/340/340/638996059011924152.png",
+        "descripcion": "Over the course of centuries, those descended from both humans and elves have developed their own communities and traditions in Khorvaire.",
+        "traits": "Darkvision, Fey Ancestry, Fey Gift, Lethargy Resilience, Skill Versatility"
+    },
+    {
+        "nombre": "Shifter",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52994/775/340/340/638996059017540274.png",
+        "descripcion": "Shifters—sometimes called “weretouched”—descend from people who contracted full or partial lycanthropy.",
+        "traits": "Bestial Instincts, Darkvision, Shifting"
+    },
+    {
+        "nombre": "Warforged",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/52994/778/340/340/638996059022064405.png",
+        "descripcion": "Warforged are mechanical beings built as weapons to fight in the Last War.",
+        "traits": "Construct, Construct Resilience, Integrated Protection, Sentry's Rest, Specialized Design, Tireless"
+    },
+    {
+        "nombre": "Aarakocra",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/805/340/340/637880558238234188.png",
+        "descripcion": "A winged people who originated on the Elemental Plane of Air, aarakocra soar through the sky wherever they wander.",
+        "traits": "Flight, Talons, Wind Caller"
+    },
+    {
+        "nombre": "Aasimar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/808/340/340/637880558243464759.png",
+        "descripcion": "Aasimar are mortals who carry a spark of the Upper Planes within their souls.\nAasimar Traits\nCelestial Resistance, Darkvision, Healing Hands, Light Bearer, Celestial Revelation",
+        "traits": ""
+    },
+    {
+        "nombre": "Air Genasi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/811/340/340/637880558247164967.png",
+        "descripcion": "Embodying many of the airy traits of their otherworldly ancestors, air genasi can draw upon their connection to the winds.",
+        "traits": "Darkvision, Unending Breath, Lightning Resistance, Mingle with the Wind"
+    },
+    {
+        "nombre": "Bugbear",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/814/340/340/637880558251875529.png",
+        "descripcion": "Despite their formidable build, bugbears are quiet skulkers, thanks to a fey magic that allows them to hide in spaces seemingly too small for them.",
+        "traits": "Darkvision, Fey Ancestry, Long-Limbed, Powerful Build, Sneaky, Surprise Attack"
+    },
+    {
+        "nombre": "Centaur",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/817/340/340/637880558257685997.png",
+        "descripcion": "Centaurs gallop throughout the multiverse and trace their origins to many different realms.",
+        "traits": "Fey, Charge, Equine Build, Hooves, Natural Affinity"
+    },
+    {
+        "nombre": "Changeling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/820/340/340/637880558263246600.png",
+        "descripcion": "For some changelings, a new face is only a disguise. For other changelings, a new face may reveal an aspect of their soul.",
+        "traits": "Fey, Changeling Instincts, Shapechanger"
+    },
+    {
+        "nombre": "Deep Gnome",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/823/340/340/637880558268426976.png",
+        "descripcion": "Deep gnomes, or svirfneblin, are natives of the Underdark and are suffused with that subterranean realm’s magic.",
+        "traits": "Gnome, Darkvision, Gift of the Svirfneblin, Gnomish Magic Resistance, Svirfneblin Camouflage"
+    },
+    {
+        "nombre": "Duergar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/826/340/340/637880558273447145.png",
+        "descripcion": "Duergar are dwarves whose ancestors were transformed by centuries living in the deepest places of the Underdark.",
+        "traits": "Dwarf, Darkvision, Duergar Magic, Dwarven Resilience, Psionic Fortitude"
+    },
+    {
+        "nombre": "Earth Genasi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/829/340/340/637880558277457736.png",
+        "descripcion": "Tracing their ancestry to dao, the genies of the Elemental Plane of Earth, earth genasi inherit dao’s steadfast strength and control over earth.",
+        "traits": "Darkvision, Earth Walk, Merge with Stone"
+    },
+    {
+        "nombre": "Eladrin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/833/340/340/637880558284138326.png",
+        "descripcion": "Eladrin are elves of the Feywild, a realm of perilous beauty and boundless magic.",
+        "traits": "Elf, Darkvision, Fey Ancestry, Fey Step, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Fairy",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/20472/300/340/340/637677434210847572.png",
+        "descripcion": "Infused with the magic of the Feywild, most fairies look like Small elves with insectile wings, but each fairy has a special physical characteristic that sets the fairy apart.",
+        "traits": "Fey, Fairy Magic, Flight"
+    },
+    {
+        "nombre": "Firbolg",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/836/340/340/637880558289018892.png",
+        "descripcion": "Distant cousins of giants, the first firbolgs wandered the primeval forests of the multiverse, and the magic of those forests entwined itself with the firbolgs’ souls.",
+        "traits": "Firbolg Magic, Hidden Step, Powerful Build, Speech of Beast and Leaf"
+    },
+    {
+        "nombre": "Fire Genasi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/839/340/340/637880558293339379.png",
+        "descripcion": "Descended from efreet, the genies of the Elemental Plane of Fire, fire genasi channel the flamboyant and often destructive nature of flame.",
+        "traits": "Darkvision, Fire Resistance, Reach to the Blaze"
+    },
+    {
+        "nombre": "Githyanki",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/842/340/340/637880558298319720.png",
+        "descripcion": "Githyanki complement their physical prowess with psionic might, instilled in them by mind flayers and cultivated over eons in the Astral Plane.",
+        "traits": "Astral Knowledge, Githyanki Psionics, Psychic Resilience"
+    },
+    {
+        "nombre": "Githzerai",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/845/340/340/637880558303930097.png",
+        "descripcion": "Eons of cultivating their mental powers within the endless chaos of Limbo have imbued githzerai with the ability to shape psionic energy to protect themselves and probe minds.",
+        "traits": "Githzerai Psionics, Mental Discipline, Psychic Resilience"
+    },
+    {
+        "nombre": "Goblin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/848/340/340/637880558308320616.png",
+        "descripcion": "Many goblins pursue their own destinies, escaping the plots of both archfey and gods.",
+        "traits": "Goblinoid, Darkvision, Fey Ancestry, Fury of the Small, Nimble Escape"
+    },
+    {
+        "nombre": "Goliath",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/851/340/340/637880558312671113.png",
+        "descripcion": "Distantly related to giants and infused with the supernatural essence of their ancestors’ mountainous home.",
+        "traits": "Little Giant, Mountain Born, Stone’s Endurance"
+    },
+    {
+        "nombre": "Harengon",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/20479/333/340/340/637677702147583039.png",
+        "descripcion": "Harengons are blessed with a little fey luck, and they often find themselves a few fortunate feet away from dangers during adventures.",
+        "traits": "Hare-Trigger, Leporine Senses, Lucky Footwork, Rabbit Hop"
+    },
+    {
+        "nombre": "Hobgoblin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/854/340/340/637880558317251137.png",
+        "descripcion": "Hobgoblins trace their origins to the ancient courts of the Feywild, where they first appeared with their goblin and bugbear kin.",
+        "traits": "Goblinoid, Darkvision, Fey Ancestry, Fey Gift, Fortune from the Many"
+    },
+    {
+        "nombre": "Kenku",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/857/340/340/637880558322752046.png",
+        "descripcion": "Whatever their true origin, kenku are most often found in the Shadowfell and the Material Plane, and they tend to have the coloration typical of ravens.",
+        "traits": "Expert Duplication, Kenku Recall, Mimicry"
+    },
+    {
+        "nombre": "Kobold",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/860/340/340/637880558325912164.png",
+        "descripcion": "Some of the smallest draconic creatures in the multiverse, kobolds display their draconic ancestry in the glint of their scales and in their roars.",
+        "traits": "Darkvision, Draconic Cry, Kobold Legacy"
+    },
+    {
+        "nombre": "Lizardfolk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/863/340/340/637880558330492909.png",
+        "descripcion": "Gifted by the gods with remarkable physical defenses and a mystical connection to the natural world, lizardfolk can survive with just their wits in situations that would be deadly for other folk.",
+        "traits": "Bite, Hold Breath, Hungry Jaws, Natural Armor, Nature’s Intuition"
+    },
+    {
+        "nombre": "Minotaur",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/866/340/340/637880558335993110.png",
+        "descripcion": "Minotaurs are barrel-chested humanoids with heads resembling those of bulls. Blessed with a supernaturally strong sense of direction, minotaurs make great navigators.",
+        "traits": "Horns, Goring Rush, Hammering Horns, Labyrinthine Recall"
+    },
+    {
+        "nombre": "Orc",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/869/340/340/637880558341143698.png",
+        "descripcion": "Gruumsh’s blessings have made orcs tireless guardians and mighty allies wherever they are found, even when they turn their devotion to other gods.",
+        "traits": "Adrenaline Rush, Darkvision, Powerful Build, Relentless Endurance"
+    },
+    {
+        "nombre": "Satyr",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/872/340/340/637880558345964024.png",
+        "descripcion": "Originating in the Feywild—a realm of pure emotion— satyrs thrive on the energy of merriment.",
+        "traits": "Fey, Ram, Magic Resistance, Mirthful Leaps, Reveler"
+    },
+    {
+        "nombre": "Sea Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/875/340/340/637880558350694580.png",
+        "descripcion": "Sea elves fell in love with the wild beauty of the ocean in the earliest days of the multiverse.",
+        "traits": "Elf, Child of the Sea, Darkvision, Fey Ancestry, Friend of the Sea, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Shadar-kai",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/878/340/340/637880558355344888.png",
+        "descripcion": "Once shadar-kai were Fey like the rest of their elven kin; now they exist in a state between life and death, thanks to being transformed by the Shadowfell.\nShadar-",
+        "traits": "Elf, Blessing of the Raven Queen, Darkvision, Fey Ancestry, Keen Senses, Necrotic Resistance, Trance"
+    },
+    {
+        "nombre": "Shifter",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/881/340/340/637880558359995408.png",
+        "descripcion": "Humanoids with a bestial aspect, shifters can’t fully change shape, but they can temporarily enhance their animalistic features by entering a state they call shifting.",
+        "traits": "Bestial Instincts, Darkvision, Shifting"
+    },
+    {
+        "nombre": "Tabaxi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/884/340/340/637880558365425808.png",
+        "descripcion": "Created by the Cat Lord—a divine being of the Upper Planes—to blend the qualities of humanoids and cats, tabaxi are a varied people in both attitude and appearance.",
+        "traits": "Cat’s Claws, Cat’s Talents, Darkvision, Feline Agility"
+    },
+    {
+        "nombre": "Tortle",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/887/340/340/637880558371096448.png",
+        "descripcion": "Carrying their shelter on their backs gives tortles a special feeling of security wherever they go, for even if they visit a far, unknown country, they have a place to lay their heads.",
+        "traits": "Claws, Hold Breath, Natural Armor, Nature’s Intuition, Shell Defense"
+    },
+    {
+        "nombre": "Triton",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/890/340/340/637880558376086808.png",
+        "descripcion": "Over time, triton have extended their stewardship over the sea floor to the ocean’s surface.",
+        "traits": "Amphibious, Control Air and Water, Darkvision, Emissary of the Sea, Guardian of the Depths"
+    },
+    {
+        "nombre": "Water Genasi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/893/340/340/637880558382857579.png",
+        "descripcion": "Water genasi are perfectly suited to life underwater and carry the power of the waves inside themselves.",
+        "traits": "Acid Resistance, Amphibious, Call to the Wave, Darkvision"
+    },
+    {
+        "nombre": "Yuan-ti",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/25746/896/340/340/637880558387597883.png",
+        "descripcion": "Blessed with resistance to magical and poisonous effects by the rituals that created them, each of these yuan-ti manifests their serpentine heritage in a variety of ways.\nYuan-",
+        "traits": "Darkvision, Magic Resistance, Poison Resilience, Serpentine Spellcasting"
+    },
+    {
+        "nombre": "Kender",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/30414/576/340/340/638046466639880074.png",
+        "descripcion": "Kender have a supernatural curiosity that drives them to adventure.\nKender Traits\nFearless, Kender Aptitude, Taunt",
+        "traits": ""
+    },
+    {
+        "nombre": "Astral Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/28079/974/340/340/637961801034929138.png",
+        "descripcion": "Groups of elves ventured from the Feywild to the Astral Plane to be closer to their gods. Life in the Silver Void has imbued their souls with a spark of divine light.\nAstral Elf Traits\nElf, Astral Fire, Darkvision, Fey Ancestry, Keen Senses, Starlight Step, Astral Trance",
+        "traits": ""
+    },
+    {
+        "nombre": "Autognome",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/28079/977/340/340/637961801041012943.png",
+        "descripcion": "Sometimes, because of a malfunction or a unique circumstance, an autognome becomes separated from its creator and strikes out on its own.\nAutognome Traits\nConstruct, Armored Casing, Built for Success, Healing Machine, Mechanical Nature, Sentry’s Rest, Specialized Design",
+        "traits": ""
+    },
+    {
+        "nombre": "Giff",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/28079/980/340/340/637961801046316799.png",
+        "descripcion": "As beings of impressive size and unforgettable appearance, giff are noticed wherever they go.\nGiff Traits\nAstral Spark, Firearms Mastery, Hippo Build",
+        "traits": ""
+    },
+    {
+        "nombre": "Hadozee",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/30164/439/340/340/638036921763577674.png",
+        "descripcion": "Hadozees are sapient, bipedal beings eager to leave behind the fearsome predators of their homeworld and explore other worlds.",
+        "traits": "Dexterous Feet, Glide, Hadozee Dodge"
+    },
+    {
+        "nombre": "Plasmoid",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/28079/987/340/340/637961801059732713.png",
+        "descripcion": "Plasmoids are amorphous beings with no typical shape. In the presence of other folk, they often adopt a similar shape, but there’s little chance of mistaking a plasmoid for anything else.\nPlasmoid Traits\nOoze, Amorphous, Darkvision, Hold Breath, Natural Resilience, Shape Self",
+        "traits": ""
+    },
+    {
+        "nombre": "Thri-kreen",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/28079/990/340/340/637961801065660697.png",
+        "descripcion": "Thri-kreen speak by clacking their mandibles and waving their antennae, indicating what they are thinking and feeling.\nThri-",
+        "traits": "Monstrosity, Chameleon Carapace, Darkvision, Secondary Arms, Sleepless, Thri-kreen Telepathy"
+    },
+    {
+        "nombre": "Owlin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/22134/796/340/340/637743371993964160.png",
+        "descripcion": "Like owls, owlin are graced with feathers that make no sound when they move or fly, making it easy for them to sneak up on you in the library.",
+        "traits": "Darkvision, Flight, Silent Feathers"
+    },
+    {
+        "nombre": "Dhampir",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55074/780/340/340/639075452416458187.png",
+        "descripcion": "Dhampirs are poised between the worlds of the living and the dead, retaining their grip on life yet are endlessly tested by vicious hungers.",
+        "traits": "Ancestral Legacy, Darkvision, Deathless Nature, Spider Climb, Vampiric Bite"
+    },
+    {
+        "nombre": "Hexblood",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55074/808/340/340/639075453367298938.png",
+        "descripcion": "Hexbloods are individuals infused with eldritch magic, fey energy, or mysterious witchcraft.",
+        "traits": "Fey, Ancestral Legacy, Darkvision, Eerie Token, Hex Magic"
+    },
+    {
+        "nombre": "Reborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55074/848/340/340/639075454991690273.png",
+        "descripcion": "Reborn are individuals who have died yet, somehow, still live. Whatever their origins, reborn know a new life and seek experiences and answers all their own.",
+        "traits": "Ancestral Legacy, Deathless Nature, Knowledge from a Past Life"
+    },
+    {
+        "nombre": "Leonin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/10836/174/340/340/637266329893978901.png",
+        "descripcion": "Nomadic, lion-like humanoids who rarely interact with other peoples, having all they need in their shimmering homeland.",
+        "traits": "+2 Constitution, +1 Strength, Darkvision, Claws,  Hunter's Instincts, Daunting Roar."
+    },
+    {
+        "nombre": "Satyr",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/10836/182/340/340/637266330202076451.png",
+        "descripcion": "Satyrs embody a fusion of humanoid civilization with the freedom of wild beasts.",
+        "traits": "+2 Charisma, +1 Dexterity, Fey, Ram, Magic Resistance, Mirthful Leaps, Reveler."
+    },
+    {
+        "nombre": "Changeling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/7743/443/340/340/637093220265349425.png",
+        "descripcion": "A changeling can shift its face and form with a thought as a form of artistic and emotional expression.",
+        "traits": "+2 Charisma, +1 to One Other Ability Score, Shapechanger, Changeling Instincts"
+    },
+    {
+        "nombre": "Kalashtar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/7744/223/340/340/637093376876236043.png",
+        "descripcion": "The kalashtar are a compound people created from the union of humanity and renegade spirits from the plane of dreams.",
+        "traits": "+2 Wisdom, +1 Charisma, Dual Mind, Mental Discipline, Mind Link, Severed from Dreams"
+    },
+    {
+        "nombre": "Shifter",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/7744/803/340/340/637093441072378104.png",
+        "descripcion": "Shifters - sometimes called the weretouched - are humanoids with a bestial aspect.",
+        "traits": "Darkvision, Shifting"
+    },
+    {
+        "nombre": "Warforged",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/7745/909/340/340/637093534176301920.png",
+        "descripcion": "Warforged are made from wood and metal, but they can feel pain and emotion. Built as weapons, they must now find a purpose beyond war.",
+        "traits": "+2 Constitution, +1 to One Other Ability Score, Constructed Resilience, Sentry's Rest, Integrated Protection, Specialized Design"
+    },
+    {
+        "nombre": "Verdan",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/6264/268/340/340/636957620228392831.png",
+        "descripcion": "The verdan owe their existence to chaos - doing their best to find their way in an unfamiliar world..",
+        "traits": "+1 Constitution, +2 Charisma, Black Blood Healing, Limited Telepathy, Persuasive, Telepathic Insight"
+    },
+    {
+        "nombre": "Centaur",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/655/340/340/636771267770083430.png",
+        "descripcion": "Centaurs race the wind, hooves thundering and tails streaming behind them, until the next wall looms in their path and brings them to a stop.",
+        "traits": "+2 Strength, +1 Wisdom, Fey, Charge, Hooves, Equine Build, Survivor"
+    },
+    {
+        "nombre": "Loxodon",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/668/340/340/636771268917722729.png",
+        "descripcion": "Humanoid elephants, loxodons are strong, calm, and wise.",
+        "traits": "+2 Constitution, +1 Wisdom, Powerful Build, Loxodon Serenity, Natural Armor, Trunk, Keen Smell"
+    },
+    {
+        "nombre": "Minotaur",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/666/340/340/636771268572969291.png",
+        "descripcion": "The minotaurs of Ravnica are strong in body, dedication, and courage. They are at home on the battlefield, willing to fight for their various causes.",
+        "traits": "+2 Strength, +1 Constitution, Horns, Goring Rush, Hammering Horns, Imposing Presence"
+    },
+    {
+        "nombre": "Simic Hybrid",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/674/340/340/636771269490577244.png",
+        "descripcion": "The Simic Combine uses magic to transfer the traits of animals into humans, elves, and vedalken.",
+        "traits": "+2 Constitution, +1 One Other Ability Score, Darkvision, Animal Enhancement"
+    },
+    {
+        "nombre": "Vedalken",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/670/340/340/636771269220743250.png",
+        "descripcion": "The blue-skinned vedalken strive for perfection above all else.",
+        "traits": "+2 Intelligence, +1 Wisdom, Vedalken Dispassion, Tireless Precision, Partially Amphibious"
+    },
+    {
+        "nombre": "Feral Tiefling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/267/340/340/636771217625935660.png",
+        "descripcion": "To be greeted with stares and whispers, to suffer violence and insult on the street, to see mistrust and fear in every eye: this is the lot of the tiefling.",
+        "traits": "+2 Dexterity, +1 Intelligence, Darkvision, Hellish Resistance, Infernal Legacy"
+    },
+    {
+        "nombre": "Tortle",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/308/340/340/636771220937994418.png",
+        "descripcion": "What many tortles consider a simple life, others might call a life of adventure. They are nomad survivalists eager to explore the wilderness.",
+        "traits": "+2 Strength, +1 Wisdom, Claws, Hold Breath, Natural Armor, Shell Defense, Survival Instinct"
+    },
+    {
+        "nombre": "Locathah",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/7245/523/340/340/637049342037310595.png",
+        "descripcion": "These resilient and proud fish-folk have endured war, slavery, and mistreatment at the hands of other aquatic creatures.",
+        "traits": "+2 Strength, +1 Dexterity, Natural Armor, Observant & Athletic, Leviathan Will, Limited Amphibiousness"
+    },
+    {
+        "nombre": "Grung",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/8476/811/340/340/637153723192850723.png",
+        "descripcion": "Your grung character has an assortment of inborn abilities, part and parcel of grung nature.",
+        "traits": "+2 Dexterity, +1 Constitution, Arboreal Alertness, Amphibious, Poison Immunity, Poisonous Skin, Standing Leap, Water Dependency."
+    },
+    {
+        "nombre": "Gith",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/357/340/340/636771224019481003.png",
+        "descripcion": "Long ago, the gith rose up to overthrow the mind flayers that held them in servitude, but two factions arose that remain bitter enemies today.",
+        "traits": "+1 Intelligence, Githyanki or Githzerai Traits"
+    },
+    {
+        "nombre": "Aasimar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/269/340/340/636771217817659368.png",
+        "descripcion": "Aasimar are placed in the world to serve as guardians of law and good. Their patrons expect them to strike at evil, lead by example, and further the cause o\nf justice.",
+        "traits": "+2 Charisma, Darkvision, Celestial Resistance, Healing Hands, Light Bearer"
+    },
+    {
+        "nombre": "Bugbear",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/274/340/340/636771218026153220.png",
+        "descripcion": "Bugbears feature in the nightmare tales of many races — great, hairy beasts that creep through the shadows as quiet as cats.",
+        "traits": "+2 Strength, +1 Dexterity, Darkvision, Long-Limbed, Powerful Build, Sneaky, Surprise Attack"
+    },
+    {
+        "nombre": "Firbolg",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/279/340/340/636771218287282066.png",
+        "descripcion": "Firbolg tribes cloister in remote forest strongholds, preferring to spend their days in quiet harmony with the woods.",
+        "traits": "+2 Wisdom, +1 Strength, Firbolg Magic, Hidden Step, Powerful Build, Speech of Beast and Leaf"
+    },
+    {
+        "nombre": "Goblin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/282/340/340/636771218480367554.png",
+        "descripcion": "Goblins occupy an uneasy place in a dangerous world, and they react by lashing out at any creatures they believe they can bully.",
+        "traits": "+2 Dexterity, +1 Constitution, Darkvision, Fury of the Small, Nimble Escape"
+    },
+    {
+        "nombre": "Hobgoblin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/284/340/340/636771218734797400.png",
+        "descripcion": "War is the lifeblood of hobgoblins. Its glories are the dreams that inspire them. Its horrors don’t feature in their nightmares.",
+        "traits": "+2 Constitution, +1 Intelligence, Darkvision, Martial Training, Saving Face"
+    },
+    {
+        "nombre": "Kenku",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/287/340/340/636771218949892742.png",
+        "descripcion": "Haunted by an ancient crime that robbed them of their wings, the kenku wander the world as vagabonds and burglars who live at the edge of human society.",
+        "traits": "+2 Dexterity, +1 Wisdom, Expert Forgery, Kenku Training, Mimicry"
+    },
+    {
+        "nombre": "Kobold",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/289/340/340/636771219177772244.png",
+        "descripcion": "Kobolds are typically timid and shy away from conflict, but they are dangerous and vicious if cornered.",
+        "traits": "+2 Dexterity, Darkvision, Grovel, Cower, and Beg, Pack Tactics, Sunlight Sensitivity"
+    },
+    {
+        "nombre": "Lizardfolk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/291/340/340/636771219351469496.png",
+        "descripcion": "Lizardfolk possess an alien and inscrutable mindset, their desires and thoughts driven by a different set of basic principles than those of warm-blooded creatures.",
+        "traits": "+2 Constitution, +1 Wisdom, Bite, Cunning Artisan, Hold Breath, Hunter's Lore, Natural Armor, Hungry Jaws"
+    },
+    {
+        "nombre": "Orc",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/296/340/340/636771219627208978.png",
+        "descripcion": "Orcs live a life that has no place for weakness, and every warrior must be strong enough to take what is needed by force.",
+        "traits": "+2 Strength, +1 Constitution, Darkvision, Aggressive, Primal Intuition, Powerful Build"
+    },
+    {
+        "nombre": "Tabaxi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/298/340/340/636771219865406289.png",
+        "descripcion": "Hailing from a strange and distant land, wandering tabaxi are catlike humanoids driven by curiosity to collect interesting artifacts, gather tales and stories, and lay eyes on all the world’s wonders.",
+        "traits": "+2 Dexterity, +1 Charisma, Darkvision, Feline Agility, Cat's Claws, Cat's Talent"
+    },
+    {
+        "nombre": "Triton",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/300/340/340/636771220145505187.png",
+        "descripcion": "Long-established guardians of the deep ocean floor, in recent years the noble tritons have become increasingly active in the wo\nrld above.",
+        "traits": "+1 Strength, +1 Constitution, +1 Charisma, Amphibious, Control Air and Water, Emissary of the Sea, Guardians of the Depths"
+    },
+    {
+        "nombre": "Yuan-ti Pureblood",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/302/340/340/636771220371212974.png",
+        "descripcion": "The serpent creatures known as yuan-ti are all that remains of an ancient, decadent human empire.",
+        "traits": "+2 Charisma, +1 Intelligence, Darkvision, Innate Spellcasting, Magic Resistance, Poison Immunity"
+    },
+    {
+        "nombre": "Aarakocra",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/256/340/340/636771216992856460.png",
+        "descripcion": "Sequestered in high mountains atop tall trees, the aarakocra, sometimes called birdfolk, evoke fear and wonder.",
+        "traits": "+2 Dexterity, +1 Wisdom, Flight, Talons"
+    },
+    {
+        "nombre": "Genasi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/258/340/340/636771217169966981.png",
+        "descripcion": "Genasi carry the power of the elemental planes of air, earth, fire, and water in their blood.",
+        "traits": "+2 Constitution, Air, Earth, Fire, Water Subraces"
+    },
+    {
+        "nombre": "Goliath",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/265/340/340/636771217418040075.png",
+        "descripcion": "Strong and reclusive, every day brings a new challenge to a goliath.",
+        "traits": "+2 Strength, +1 Constitution, Natural Athlete, Stone's Endurance, Powerful Build, Mountain Born"
+    },
+    {
+        "nombre": "Dragonborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/221/340/340/636771214201929248.png",
+        "descripcion": "Dragonborn look very much like dragons standing erect in humanoid form, though they lack wings or a tail.",
+        "traits": "+2 Strength, +1 Charisma, Draconic Ancestry, Breath Weapon, Damage Resistance"
+    },
+    {
+        "nombre": "Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/229/340/340/636771215011009840.png",
+        "descripcion": "Bold and hardy, dwarves are known as skilled warriors, miners, and workers of stone and metal.",
+        "traits": "+2 Constitution, Darkvision, Dwarven Resilience, Dwarven Combat Training, Stonecunning"
+    },
+    {
+        "nombre": "Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/233/340/340/636771215280662397.png",
+        "descripcion": "Elves are a magical people of otherworldly grace, living in the world but not entirely part of it.",
+        "traits": "+2 Dexterity, Darkvision, Keen Senses, Fey Ancestry, Trance"
+    },
+    {
+        "nombre": "Gnome",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/238/340/340/636771215623971660.png",
+        "descripcion": "A gnome’s energy and enthusiasm for living shines through every inch of his or her tiny body.",
+        "traits": "+2 Intelligence, Darkvision, Gnome Cunning"
+    },
+    {
+        "nombre": "Half-Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/241/340/340/636771215841402193.png",
+        "descripcion": "Half-elves combine what some say are the best qualities of their elf and human parents.",
+        "traits": "+2 Charisma, +1 to Two Other Ability Scores, Darkvision, Fey Ancestry, Skill Versatility"
+    },
+    {
+        "nombre": "Halfling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/242/340/340/636771216077429600.png",
+        "descripcion": "The diminutive halflings survive in a world full of larger creatures by avoiding notice or, barring that, avoiding offense.",
+        "traits": "+2 Dexterity, Lucky, Brave, Halfling Nimbleness"
+    },
+    {
+        "nombre": "Half-Orc",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/245/340/340/636771216332458941.png",
+        "descripcion": "Some half-orcs rise to become proud leaders of orc communities. Some venture into the world to prove their worth. Many of these become adventurers, achieving greatness for their mighty deeds.",
+        "traits": "+2 Strength, +1 Constitution, Darkvision, Menacing, Relentless Endurance, Savage Attacks"
+    },
+    {
+        "nombre": "Human",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/248/340/340/636771216546324720.png",
+        "descripcion": "Humans are the most adaptable and ambitious people among the common races. Whatever drives them, humans are the innovators, the achievers, and the pioneers of the worlds.",
+        "traits": "+1 to All Ability Scores, Extra Language"
+    },
+    {
+        "nombre": "Tiefling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/4808/252/340/340/636771216810902999.png",
+        "descripcion": "To be greeted with stares and whispers, to suffer violence and insult on the street, to see mistrust and fear in every eye: this is the lot of the tiefling.",
+        "traits": "+2 Charisma, +1 Intelligence, Darkvision, Hellish Resistance, Infernal Legacy"
+    },
+    {
+        "nombre": "Geppettin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/48327/664/340/340/638790352913969069.png",
+        "descripcion": "Most geppettin find some form of work or profession in entertainment, but a few find fantastic success as spies and assassins.",
+        "traits": "Darkvision, Construct Nature, Handcrafted Quality, Gepettin Construction"
+    },
+    {
+        "nombre": "Mandrake",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/48327/667/340/340/638790352918509285.png",
+        "descripcion": "Mandrakes are green emissaries who stand between the realms of animals and plants, making peace for all parties.",
+        "traits": "Plant Nature, Natural Connection, Root Magic, Entangling Vines"
+    },
+    {
+        "nombre": "Aasimar (Exploring Eberron)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/272/340/340/639048225331983300.png",
+        "descripcion": "Aasimar are individuals shaped by exposure to divine forces or the energies of the planes.",
+        "traits": "In Eberron, there are two unusual forms of Aasimar."
+    },
+    {
+        "nombre": "Dhakaani Ghaal’dar (Hobgoblin)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/275/340/340/639048225334633220.png",
+        "descripcion": "Dhakaani hobgoblins are known as ghaal’dar, “mighty folk”—known for their versatility and their vision.\nDhakaani Ghaal’",
+        "traits": "Darkvision, Discipline, Strength in Unity, War and Peace"
+    },
+    {
+        "nombre": "Dhakaani Golin’dar (Goblin)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/278/340/340/639048225337599526.png",
+        "descripcion": "Dhakaani goblins are known as\ngolin’dar\n, “quick folk” and are respected for their smithing and manufacturing contributions.\nDhakaani Golin’",
+        "traits": "Darkvision, Discipline, Naturally Stealthy, Nimbleness"
+    },
+    {
+        "nombre": "Dhakaani Guul’dar (Bugbear)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/281/340/340/639048225340408954.png",
+        "descripcion": "Dhakaani bugbears are known as\nguul’dar\n, “strong folk,” and are celebrated for their strength and courage.\nDhakaani Guul’",
+        "traits": "Darkvision, Brave, Long Limbed, Powerful Build, Stand by the Strong"
+    },
+    {
+        "nombre": "Gnoll",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/284/340/340/639048225343526087.png",
+        "descripcion": "Gnolls were once hyenas infused with malefic power by archfiends of war and the wild",
+        "traits": "Darkvision, Bite, Hunter's Senses, Rampage"
+    },
+    {
+        "nombre": "Jhorgun'taal (Half-orc)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/287/340/340/639048225346491865.png",
+        "descripcion": "Jhorgun’taal\n, “children of two bloods” are celebrated as a symbol of the bond between orcs and humans.\nJhorgun’",
+        "traits": "Darkvision, Relentless Endurance, Versatile"
+    },
+    {
+        "nombre": "Kalamer Landwalker (Merfolk)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/290/340/340/639048225349142641.png",
+        "descripcion": "Kalamer Landwalkers are merfolk who embrace life above the water.",
+        "traits": "Darkvision, Amphibious, Blessing of the Sea, Karakala Lore, Swift Swimmer"
+    },
+    {
+        "nombre": "Ruinbound",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/293/340/340/639048225352262410.png",
+        "descripcion": "A Ruinbound is born with a personal symbiont—an unnatural entity bound to the child.",
+        "traits": "Darkvision, Personal Symbiont, Symbiont Mastery, Unnatural Resilience"
+    },
+    {
+        "nombre": "Sahuagin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/54344/297/340/340/639048225355069613.png",
+        "descripcion": "The sahuagin are an ancient species spawned in the ocean depths. With their armored skin and fearsome demeanor, they have long inspired terror in the people of the surface world.",
+        "traits": "Darkvision, Swift Swimmer, Blood Frenzy, Natural Armor, Limited Amphibiousness"
+    },
+    {
+        "nombre": "Alfar (Hidden Elf)",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56570/20/340/340/639141947333977509.png",
+        "descripcion": "The alfar are an extremely rare lineage of elves who chose to remain in the North when their kin fled to southern lands.",
+        "traits": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Baugsmidr Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56570/24/340/340/639141947471187544.png",
+        "descripcion": "Baugsmidr dwarves are sometimes called “ring dwarves” by outsiders for their knack with crafting magical rings.",
+        "traits": "Arcane Lore, Darkvision, Dwarven Resilience, Magical Crafter, Sense Magic"
+    },
+    {
+        "nombre": "Bearfolk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56555/286/340/340/639141195967966636.png",
+        "descripcion": "Bearfolk are individuals shaped by exposure to divine forces or the energies of the planes.",
+        "traits": "Apex Predator, Wild Heart, Thick Coat"
+    },
+    {
+        "nombre": "Beastkin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56570/25/340/340/639141947636017540.png",
+        "descripcion": "Born between civilization and the wilds, beastkin are as varied as the animal kingdom itself.",
+        "traits": "Animal Instinct, Natural Weapons, Natural Adaptation"
+    },
+    {
+        "nombre": "Fjord Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56570/29/340/340/639141947788097599.png",
+        "descripcion": "Fjord dwarves prefer open sea air and the deck planks of a ship beneath their feet.",
+        "traits": "Darkvision, Dwarven Toughness, Fjord Warrior, Wavecunning"
+    },
+    {
+        "nombre": "Giantkin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56555/298/340/340/639141195981539024.png",
+        "descripcion": "The skalds don’t admit to knowing stories of the first giantkin, but few giantkin care about or dwell on their origin.",
+        "traits": "Catch and Throw, Powerful Build, Giantkin Ancestry"
+    },
+    {
+        "nombre": "Ice Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56555/301/340/340/639141195985127506.png",
+        "descripcion": "Ice elves are largely insular and fiercely self-sufficient.",
+        "traits": "Darkvision, Elven Lineage, Fey Ancestry, Keen Senses, Trance"
+    },
+    {
+        "nombre": "Trollkin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56570/39/340/340/639141948496037718.png",
+        "descripcion": "In ancient times, ogres, trolls, and fey would sometimes take humans as mates. The humanoid children of these unlikely unions are known as trollkin.",
+        "traits": "Darkvision, Natural Adaptation, Natural Weapon, Trollish Regeneration"
+    },
+    {
+        "nombre": "Werekin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/56555/309/340/340/639141195994342161.png",
+        "descripcion": "Werekin are the descendants of shapechangers, and they can assume the forms of both animals and humanoids.",
+        "traits": "Darkvision, Predatory Prowess, Scent, Shift Aspect"
+    },
+    {
+        "nombre": "Manikin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/57488/567/340/340/639183490849402988.png",
+        "descripcion": "Often called ‘marionettes’ or ‘living dolls’, Manikin constructs were originally the creations of the Scions.",
+        "traits": "Born to Serve, Electric Heart, Integrated Gold Plating, Living Material, Service Model"
+    },
+    {
+        "nombre": "Scourgeborne",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/57488/572/340/340/639183491016662995.png",
+        "descripcion": "The more resentment, hatred and anger one possesses, the more monstrous the appearance of the Scourgeborne.\nScourgeborneTraits\nBorn of Madness, Eldritch Curse, Feral Limbs, Monstrous Lineage",
+        "traits": ""
+    },
+    {
+        "nombre": "Bearfolk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/578/340/340/638578926726101567.png",
+        "descripcion": "All bearfolk share an inherent iron resolve. Only by banding together in tight-knit communities dedicated to fulfilling their noble purpose have the bearfolk miraculously continued to thrive.",
+        "traits": "+2 Strength, Bite, Natural Armor, Powerful Build, Ursine Talent"
+    },
+    {
+        "nombre": "Darakhul",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/581/340/340/638578926730157246.png",
+        "descripcion": "The darakhul are no strangers to darkness, and over the years, they deftly adapted to their new home and carved out a thriving civilization in the Shadow Realm.",
+        "traits": "+1 Constitution, Darkvision, Hunger for Flesh, Imperfect Undeath, Powerful Jaw, Undead Vitality"
+    },
+    {
+        "nombre": "Erina",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/584/340/340/638578926736105150.png",
+        "descripcion": "The erina are a small-statured species of creatures resembling bipedal hedgehogs.",
+        "traits": "+2 Dexterity, +1 Wisdom or Charisma, Darkvision, Hardy, Spines, Keen Senses, Digger"
+    },
+    {
+        "nombre": "Quickstep",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/587/340/340/638578926740003921.png",
+        "descripcion": "Quicksteps have a fondness for finery and feel right at home amid the riches of court life. As their name implies, they possess a natural affinity for speed, which makes them exquisitely qualified sabotage and dueling.",
+        "traits": "+2 Dexterity, +1 Charisma, Darkvision, Fey Ancestry, Nimble, Startling Speed"
+    },
+    {
+        "nombre": "Ratatosk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/590/340/340/638578926744237350.png",
+        "descripcion": "In recent decades, the squirrel-like beings called ratatosk have grown bored with simply safeguarding the World Tree and have decided to more actively battle corruption in the Shadow Realm.",
+        "traits": "+2 Dexterity, -2 Strength, Darkvision, Grounded Celestial, Sharp Tusks, Telepathic"
+    },
+    {
+        "nombre": "Ravenfolk",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/593/340/340/638578926748448900.png",
+        "descripcion": "Few races in Midgard live amid so much rumor, suspicion, and outright falsehood as the ravenfolk.",
+        "traits": "+2 Dexterity, +1 Charisma, Sudden Attack, Mimicry, Trickster"
+    },
+    {
+        "nombre": "Satarre",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/596/340/340/638578926752818242.png",
+        "descripcion": "The satarre are powerful and wise creatures often found serving dark cults or (less often) warning other races of the plans of such cults.",
+        "traits": "+2 Constitution, +1 Intelligence, Darkvision, A Friend to Death, Keeper of Secrets, Carrier of Rot"
+    },
+    {
+        "nombre": "Shade",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/599/340/340/638578926757031020.png",
+        "descripcion": "Life leaves echoes in its wake, whether crumbled remnants of a bygone civilization or even the echo of an individual soul left behind to haunt the living world.",
+        "traits": "+1 Charisma, +1 Another Ability Score, Ghostly Flesh, Imperfect Undeath, Life Drain, Spectral Resilience, Living Origin"
+    },
+    {
+        "nombre": "Shadow Goblin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/602/340/340/638578926761418052.png",
+        "descripcion": "These goblins are closer to fey than to their monstrous cousins in the mortal lands, and their cunning dispositions allow them to integrate into the shadow courts.",
+        "traits": "+2 Dexterity, +1 Charisma, Darkvision, Quick Wit, Shadow Camouflage, Stink Eye, Sunlight Sensitivity, Unseelie Blessing"
+    },
+    {
+        "nombre": "Umbral Human",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/43283/605/340/340/638578926765494863.png",
+        "descripcion": "The Shadow Realm twists beings with its magic, and in the case of the umbral humans, this influence can have radical effects.",
+        "traits": "+2 to One Ability Score, +1 to One Other Ability Score, Darkvision, Dark Infusion, Fade Away"
+    },
+    {
+        "nombre": "The Disembodied",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/42589/290/340/340/638548478841495366.png",
+        "descripcion": "The Disembodied are the survivors of the Ethereal Rift, trapped between worlds with a tenuous grasp on the Material Plane.",
+        "traits": "+2 Intelligence, +1 Dexterity, Fade Away, Planar Outcast, Arcane Origins"
+    },
+    {
+        "nombre": "Wechselkind",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/42589/293/340/340/638548478846175062.png",
+        "descripcion": "A wechselkind is a construct crafted of wood, clay, and ceramic in the form of a small child.\nWechselkind Traits\n+2 Constitution, +1 Charisma, Artificial Form, Faerie Glamour, Childish Agility",
+        "traits": ""
+    },
+    {
+        "nombre": "Dara",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/48041/897/340/340/638778346907975593.png",
+        "descripcion": "Dara often gravitate toward being wanderers, seeking out anything that interests them, and many scrawl notes and sketches as they are observing.",
+        "traits": "Awakened Skills, Create Talisman, Sacred Revelation, Impart Knowledge"
+    },
+    {
+        "nombre": "Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/48041/900/340/340/638778346911136630.png",
+        "descripcion": "The elves of Obojima possess a deep and special bond with the enigmatic Spirit Realm and its native spirits.",
+        "traits": "Darkvision, Ethereal Sight, Oaka Birthmark"
+    },
+    {
+        "nombre": "Nakudama",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/48041/903/340/340/638778346914879644.png",
+        "descripcion": "The amphibious Nakudama seem to partake in all things with a sense of eagerness and excitement.",
+        "traits": "Swim Speed, Amphibious, Standing Leap, Grasping Tongue, Latching Tongue"
+    },
+    {
+        "nombre": "Cervan",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/833/340/340/638433706624044176.png",
+        "descripcion": "Cervans are a versatile deer-like folk who make their homes in small, intimate villages throughout Humblewood.",
+        "traits": "+2 Constitution, Practical, Surge of Vigor"
+    },
+    {
+        "nombre": "Corvum",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/836/340/340/638433706629036032.png",
+        "descripcion": "Corvums are a crow-like race with dark feathers and sharp minds. Corvums are crafty and they tend to get what they want, one way or another.",
+        "traits": "+2 Intelligence, Glide, Talons, Learned, Appraising Eye"
+    },
+    {
+        "nombre": "Gallus",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/839/340/340/638433706632935823.png",
+        "descripcion": "Gallus have a deep respect for nature and a love of gardening unmatched by other birdfolk. They value their social bonds above all else, and are always ready to help their neighbors.",
+        "traits": "+2 Wisdom, Glide, Wing Flap, Communal, Militia Training, Of the People"
+    },
+    {
+        "nombre": "Hedge",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/842/340/340/638433706636992084.png",
+        "descripcion": "The most diplomatic and good natured of all the humblefolk, hedges like to live quiet lives in villages throughout the Wood, or within the safety of birdfolk perches.",
+        "traits": "+2 Charisma, +1 Wisdom, Natural Burrowers, Spiny Quills, Curl Up, Forest Magic, Speak With Bugs"
+    },
+    {
+        "nombre": "Jerbeen",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/845/340/340/638433706641671683.png",
+        "descripcion": "Jerbeens are small mouse-like folk with long, furred tails that help them balance.",
+        "traits": "+1 Charisma, +2 Dexterity, Standing Leap, Nimbleness, Take Heart, Team Tactics"
+    },
+    {
+        "nombre": "Luma",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/848/340/340/638433706646819660.png",
+        "descripcion": "Lumas are smaller than most birdfolk, and resemble either doves or pigeons. They are as often shunned for their eccentricities as they are celebrated for them.",
+        "traits": "+2 Charisma, Glide, Wing Flap, Touched,  Fated"
+    },
+    {
+        "nombre": "Mapach",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/851/340/340/638433706651031612.png",
+        "descripcion": "Naturally curious, mapachs are a medium-sized racoon-like race.",
+        "traits": "+2 Wisdom, +1 Constitution, Darkvision, Expert Climbers, Resilience, Scroungecraft, Skulker"
+    },
+    {
+        "nombre": "Raptor",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/854/340/340/638433706656799463.png",
+        "descripcion": "Resembling small hawks, eagles, and other birds of prey, they have sharp talons and agile builds that help them effortlessly glide through the canopy.",
+        "traits": "+2 Dexterity, Glide, Talons, Keen Senses, Woodland Hunter, Hunter’s Training"
+    },
+    {
+        "nombre": "Strig",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/857/340/340/638433706661483797.png",
+        "descripcion": "Resembling owls, their thick feathers, solid bodies, and broad wings have earned them a reputation as the most powerful of the birdfolk races.",
+        "traits": "+2 Strength, Glide, Talons, Darkvision, Patterned Feathers"
+    },
+    {
+        "nombre": "Vulpin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/39918/860/340/340/638433706665227630.png",
+        "descripcion": "One of the least understood and most often vilified humblefolk in the Wood, vulpins have earned a bad reputation that isn’t entirely deserved.",
+        "traits": "+2 Intelligence, +1 Charisma, Darkvision, Bite, Evasive, Bewitching Guile"
+    },
+    {
+        "nombre": "Cnidaran",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/47747/361/340/340/638766223123020440.png",
+        "descripcion": "Cnidarans can become enraptured by wanderlust and spend their days among winding ocean currents, delving into damp dungeons, and cavorting in ports with others.",
+        "traits": "Constitution +1, Swim Speed, Amphibious, Nematocyst/Shimmerskin Species Option"
+    },
+    {
+        "nombre": "Cyclopian",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/47747/364/340/340/638766223127075977.png",
+        "descripcion": "The pursuit of knowledge and the acquisition of secrets are common practices among any creature raised by cyclopians.",
+        "traits": "Intelligence +2, Dexterity/Wisdom +1, Darkvision, Knowledge Seeker, Savant of Secrets, Thought for Food, Top Shelf"
+    },
+    {
+        "nombre": "Gobboc",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/47747/367/340/340/638766223131776751.png",
+        "descripcion": "Nestled in secluded clearings in the woods, on hilltops with extraordinary vantages, or in easily collapsible canyons, gobbocs seek safety above all else.",
+        "traits": "Dexterity +2, Charisma/Wisdom +1, Coward’s Creed, Feathered, Gallus Domesticus, Headless Chicken"
+    },
+    {
+        "nombre": "Golynn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/47747/370/340/340/638766223135679443.png",
+        "descripcion": "Vivacious wanderers, golynn are creatures of nature and are natural adventurers.",
+        "traits": "Constitution +2, Strength +1, Natural Armour, Powerful Build, Shovel Talons, Drill Dervish, Tremorsense"
+    },
+    {
+        "nombre": "Rakin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/47747/373/340/340/638766223139730735.png",
+        "descripcion": "Rakin can be found at all levels of society, a product of their ingeniousness and habit of getting into trouble.",
+        "traits": "Dexterity +2, Darkvision, Climb Speed, Posskin/Tanukin/Urkin Species Options"
+    },
+    {
+        "nombre": "Lotol",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55407/675/340/340/639089451903487288.png",
+        "descripcion": "Creatures of swamp, river, and lake, these salamander-kin go with the flow—literally. Where the water wends, lotol make their home.",
+        "traits": "Wisdom +2, Constitution +1, Oblivious, Slippery Skin, Adaptive Polymorphism"
+    },
+    {
+        "nombre": "Mycelian",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55407/678/340/340/639089451907697181.png",
+        "descripcion": "Reusing and recycling are key tenets in the life of any mycelian.",
+        "traits": "Constitution +2, Additional +1, Symbiotic Assimilation, Spore Spray, Insporeation"
+    },
+    {
+        "nombre": "Ombrask",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55407/681/340/340/639089451910973243.png",
+        "descripcion": "Known as ombrasks, these translucent creatures hail from a variety of heritages.",
+        "traits": "Dexterity +2, Additional +1, Darkvision, Fade Away, Lightbender, Trackless, Voice Thief"
+    },
+    {
+        "nombre": "Oozekin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55407/686/340/340/639089451915341376.png",
+        "descripcion": "Naturally curious, oozekin do not have a culture of their own; instead, they tend to assimilate with whoever is ready to accept their slimy, invertebrate form.",
+        "traits": "Constitution +2, Strength +1, Darkvision, Acidic Flesh, Reshapeable"
+    },
+    {
+        "nombre": "Opteran",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55407/689/340/340/639089451918773411.png",
+        "descripcion": "A sedentary life among the birds and insects of their treetop dwellings is the most adventurous goal of many opterans’ lives.",
+        "traits": "Charisma +2, Metamorphosis"
+    },
+    {
+        "nombre": "Feathren",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55766/188/340/340/639104844269789822.png",
+        "descripcion": "Feathren unite remarkable aspects of two otherwise disparate creatures. Their strong legs are feline, while their chest, arms, and head are avian.\nFeathren Traits\nDarkvision, Feathren Ancestry, Kindred Speech, Natural Creator, Talons",
+        "traits": ""
+    },
+    {
+        "nombre": "Ashborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/395/340/340/638856854350097800.png",
+        "descripcion": "Ashborn are an imp-like species native to Chernabos.",
+        "traits": "Ashen Legacy, Darkvision, Fiendish Fortune, Scorpion Sting"
+    },
+    {
+        "nombre": "Azureborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/398/340/340/638856854354156155.png",
+        "descripcion": "Azureborn (A-zher-born) are a harpy-like species native to Astramar.",
+        "traits": "Azure Legacy, Darkvision, Glimpse Fate, Winds of Magic"
+    },
+    {
+        "nombre": "Bogborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/402/340/340/638856854358211704.png",
+        "descripcion": "Bogborn are a troll-like species native to Zulrogg, usually rising from the still, dark waters of the swampy province.",
+        "traits": "Bog Bulk, Darkvision, Guiding Bond, Keen Senses, Regeneration"
+    },
+    {
+        "nombre": "Curseborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/405/340/340/638856854361954039.png",
+        "descripcion": "Curseborn are a werewolf-like species native to Edwardia, often emerging from the dense, cursed fog that rolls across the province.",
+        "traits": "Cursed Claws, Darkvision, Grey Balance, Lupine Sense"
+    },
+    {
+        "nombre": "Deepborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/409/340/340/638856854365698129.png",
+        "descripcion": "Deepborn are a fish-like species native to Olmarsh.",
+        "traits": "Amphibious. Darkvision. Eldritch Gibbering. Endless Hunger."
+    },
+    {
+        "nombre": "Gnarlborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/412/340/340/638856854369292244.png",
+        "descripcion": "Gnarlborn are a tree-like species usually sprouting up from the soil of the twisted, dark forest.",
+        "traits": "Deep Roots, Elderwood Whispers, Grasping Branches, Root Sense, Towering Size"
+    },
+    {
+        "nombre": "Graveborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/415/340/340/638856854372874231.png",
+        "descripcion": "Graveborn are a ghoul-like species native to Syndramas",
+        "traits": "Darkvision, Devour Corpse, Frozen Waste, Infused Drakkonite"
+    },
+    {
+        "nombre": "Harvestborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/418/340/340/638856854377554575.png",
+        "descripcion": "Harvestborn are a scarecrow-like species native to Enoch.",
+        "traits": "Culling, Gift of the Green, Jack-O-Lantern, Scarecrow Nature, Watchful Rest"
+    },
+    {
+        "nombre": "Plagueborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/421/340/340/638856854381610512.png",
+        "descripcion": "Plagueborn are a rat-like species native to Bubonia.",
+        "traits": "Born in Filth, Darkvision, Infected Cunning, Plague Bearer"
+    },
+    {
+        "nombre": "Relicborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/424/340/340/638856854385666462.png",
+        "descripcion": "Relicborn are a skeleton-like species native to Kalero, generally emerging from the numerous tombs and crypts that line the canyon walls of the province.",
+        "traits": "Dance of Death, Eternal Party, Moment of Remembrance, Soul of Revelry"
+    },
+    {
+        "nombre": "Silkborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/427/340/340/638856854389566618.png",
+        "descripcion": "Silkborn are a spider-like species typically emerging from the subterranean province.",
+        "traits": "Bejeweled Carapace, Darkvision, Silken Legacy, Spider Climb"
+    },
+    {
+        "nombre": "Stoneborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/430/340/340/638856854393311996.png",
+        "descripcion": "Stoneborn are a gargoyle-like species, usually meticulously carved by the lord of the province.",
+        "traits": "Argent Gleam, Silver Bulwark, Watchful Senses"
+    },
+    {
+        "nombre": "Threadborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/49826/433/340/340/638856854397682323.png",
+        "descripcion": "Threadborn are a doll-like species native to Picco.",
+        "traits": "Ball-jointed, Innocent Mind, Sewn Nature, Soothing Heart, You've Got a Friend"
+    },
+    {
+        "nombre": "Accursed",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/555/340/340/638914752717615055.png",
+        "descripcion": "The accursed are the rarest and least understood of all the heritages of Etharis—because each accursed is effectively a heritage unto themself.",
+        "traits": "The unique nature behind an Accursed's creation or the evolution of the exceedingly rare kind dictates the traits that define them."
+    },
+    {
+        "nombre": "Arisen",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/557/340/340/638914752720423019.png",
+        "descripcion": "The artificial forms that all Arisen share often establish the baseline of their talents and instincts.",
+        "traits": "Magical Fortification, Tenacious, Toughness, Artificial Form, Inured to the Elements, Embrace the Past, Magical Insight, Unnatural Healer"
+    },
+    {
+        "nombre": "Dhampir",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/560/340/340/638914752724482014.png",
+        "descripcion": "The vampiric features they inherit inevitably mark the Dhampir as who they are.",
+        "traits": "Draining Attack, Natural Attack (Fangs), Well Protected, Climber Darkvision, Eager Deceiver, Magical Savant (\nCharm Person\n), Magical Savvy (\nFriends\n)"
+    },
+    {
+        "nombre": "Disembodied",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/563/340/340/638914752728847307.png",
+        "descripcion": "Most Disembodied retain a touch of the ethereal magic that marks them as creatures of two worlds.",
+        "traits": "Magical Fortification, Master of Distraction, Out of Phase, Ethereal Fade, Inured to the Elements, Magical Insight, Magical Savant (\nFeather Fall\n), Magical Savvy (\nDancing Lights\n)"
+    },
+    {
+        "nombre": "Downcast",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/566/340/340/638914752733059455.png",
+        "descripcion": "Many Downcast channel magic driven by the vestiges of celestial power that still flow through them.",
+        "traits": "Divine Sangromancy, Touch of Life, Inured to the Elements, Meditative Rest, Tireless, Magical Savant (Cleric spells only), Magical Savvy (Thaumaturgy), Moved by Faith"
+    },
+    {
+        "nombre": "Dragonborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/569/340/340/638914752742419615.png",
+        "descripcion": "For most Dragonborn, a unique physiology defines and shapes their innate capabilities.",
+        "traits": "Breath Weapon, Damage Resistance (same as Breath Weapon), Menacing Roar, Darkvision, Natural Movement, Powerful Build, Firm Influence, Moved by Faith"
+    },
+    {
+        "nombre": "Dreamer",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/572/340/340/638914752746007729.png",
+        "descripcion": "Their long sleep and the lingering dreams that come with it shape the minds and instincts of many Dreamers.",
+        "traits": "Quick Initiative, Stalwart Reserves, Darkvision, Helping Hand, Power Nap, Dreamwalking, Improviser, Inborn Perception"
+    },
+    {
+        "nombre": "Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/575/340/340/638914752750063746.png",
+        "descripcion": "Dwarves are known for their natural resilience and for the degree to which they have adapted to living where few other folks can thrive.",
+        "traits": "Damage Resistance (Poison), Toughness, Weapon Aptitude, Darkvision, Poison Resilience, Steady, Artisanal Focus (Brewer’s Supplies, Mason’s Tools, or Smith’s Tools), Crafter’s Eye"
+    },
+    {
+        "nombre": "Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/578/340/340/638914752754590123.png",
+        "descripcion": "The ancient traditions followed by many Elves reflect a mastery of mind, body, and magic.",
+        "traits": "Awakened Mind, Focused Mind, Weapon Aptitude, Darkvision, Meditative Rest, Shroud of the Wild"
+    },
+    {
+        "nombre": "Gnome",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/581/340/340/638914752758646686.png",
+        "descripcion": "For many Gnomes, an instinctive quickness of body and mind shapes their approach to life and learning.",
+        "traits": "Magical Fortification, Quick Slip, Artifice Expertise, Darkvision, Fade Away, Magical Savvy, Masterful Aptitude, Nature’s Voice"
+    },
+    {
+        "nombre": "Grudgel",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/584/340/340/638914752763012049.png",
+        "descripcion": "Many Grudgels are shaped by living as wanderers and by a longheld fascination with crafting and magic.",
+        "traits": "Battlefield Control, Centered, Darkvision, Powerful Build, Tireless, Artisanal Focus, Impromptu Artisan, Magical Savvy (any cantrip)"
+    },
+    {
+        "nombre": "Halfling",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/587/340/340/638914752767693624.png",
+        "descripcion": "Many Halflings possess innate instincts of courage and curiosity, even if only a few get the chance to use them.",
+        "traits": "Brave, Creature Cover, Lucky, Helping Hand, Pass Through, Power Nap, Artisanal Focus (Brewer’s Supplies, Cook’s Utensils, or Potter’s Tools), Embrace the Past"
+    },
+    {
+        "nombre": "Human",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/590/340/340/638914752771124289.png",
+        "descripcion": "Many Humans possess an innate ambition, a hunger for exploration, and a willingness to stand against danger.",
+        "traits": "Awesome Critical, First Strike, Weapon Aptitude, Helping Hand, Intrinsic Orientation, Artisanal Focus, Keen Survivor, Skill Prowess"
+    },
+    {
+        "nombre": "Laneshi",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/593/340/340/638914752775180331.png",
+        "descripcion": "Their unique undersea culture shapes the talents and drives of many Laneshi.",
+        "traits": "Awakened Mind, Psychic Spirit, Amphibious, Darkvision, Swimmer, Animal Friend, Magical Savvy, Nature’s Voice"
+    },
+    {
+        "nombre": "Ogresh",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/596/340/340/638914752780172315.png",
+        "descripcion": "A wandering lifestyle, and an innate ability to read other creatures, shapes and defines many Ogresh.",
+        "traits": "Enemy in Motion, Focused Mind, Environmental Awareness, Natural Movement, Powerful Build, Calculating Listener, Commanding Insight, Persuasive Knack"
+    },
+    {
+        "nombre": "Wechselkind",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/599/340/340/638914752785788411.png",
+        "descripcion": "The magical and artificial nature shapes the aptitudes and innate features of all Wechselkind.",
+        "traits": "Creature Cover, Magical Fortification, Artificial Form, Helping Hand, Pass Through, Magical Savant (Disguise Self), Magical Savvy (Minor Illusion), Intuitive Acrobat"
+    },
+    {
+        "nombre": "Wulven",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/51097/602/340/340/638914752789845937.png",
+        "descripcion": "Many Wulven channel the natural instincts—and often the natural fierceness—of the creature their curse links them to.",
+        "traits": "Hunter’s Instinct, Natural Attack (Claws), Pack Hunter, Burst of Speed, Climber, Athlete’s Spirit, Inborn Perception, Nature’s Voice"
+    },
+    {
+        "nombre": "Canisar",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/53151/15/340/340/639002932740556523.png",
+        "descripcion": "Canisars are proud, fox-like humanoids, renowned for their fierce sense of kinship.",
+        "traits": "Darkvision, Hind Leg Dash, Fanged Jaws, Hunter Gatherer, Ancestral Blessing"
+    },
+    {
+        "nombre": "Hederan",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/53151/18/340/340/639002932745386856.png",
+        "descripcion": "Hederans are living embodiments of alpine trees, sentient beings of bark and leaf whose bodies host moss, holly and fungi.",
+        "traits": "Darkvision, Outdoor Adept, Protected by Nature, Friend of Fauna"
+    },
+    {
+        "nombre": "Snowborn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/53151/21/340/340/639002932749442911.png",
+        "descripcion": "The snowborn are a young species, and have existed for less than fifty years. A snowborn’s body is formed of compacted snow.",
+        "traits": "Chilled Anatomy, Compacted Snow, Frigid Construct"
+    },
+    {
+        "nombre": "Tarandus",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/53151/24/340/340/639002932754592785.png",
+        "descripcion": "For millennia, the tarandus have been known as a society of explorers devoted to charting and understanding the world.",
+        "traits": "Guiding Light, Antler Defence, Hooves, Born to Navigate"
+    },
+    {
+        "nombre": "Barding",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/613/340/340/638681468042112845.png",
+        "descripcion": "The Bardings are Northmen of noble origins hailing from Wilderland, far off to the east.",
+        "traits": "Strength +1, Charisma +1, Archers of Dale, Starting Virtue, Trading People"
+    },
+    {
+        "nombre": "Dwarf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/616/340/340/638681468046033751.png",
+        "descripcion": "The Dwarves are an ancient and proud folk, whose customs and traditions are mostly unknown to outsiders.\nCultural Traits\nConstitution +2, Axes of the Dwarves, Endurance of the Dwarves, Make Light of Burdens, Tool Proficiencies",
+        "traits": ""
+    },
+    {
+        "nombre": "Elf",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/619/340/340/638681468050088872.png",
+        "descripcion": "The Fair Folk of Eriador have dwelt in the Westlands since before the drowning of Beleriand.\nCultural Traits\n+2 Wisdom, Elvish Dreams, Elven-skill, Immortal Folk, Keen Eyes of the Elves",
+        "traits": ""
+    },
+    {
+        "nombre": "Hobbit",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/622/340/340/638681468053855614.png",
+        "descripcion": "A small and merry folk, possessing a love for time-honoured traditions and respectable ways, and a strong dislike for anything out of the ordinary",
+        "traits": "Dexterity +2, Hobbit Elusiveness, Hobbit-sense, Pipe-weed Lore, Unobtrusive"
+    },
+    {
+        "nombre": "Man of Bree",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/625/340/340/638681468058221646.png",
+        "descripcion": "The inhabitants of the Bree-land are the descendants of the ancient people that first dwelt in the region known today as Eriador, the Lonelands.",
+        "traits": "+1 Wisdom and Charisma, Pipe-weed Lore, See Through a Brick Wall in Time, Starting Virtue"
+    },
+    {
+        "nombre": "Ranger of the North",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/45770/628/340/340/638681468062588504.png",
+        "descripcion": "The Rangers of the North are a secret people. They wander in disguise among the ruins of what was once their kingdom.\nCultural Traits\n+1 Strength, +1 Constitution, +1 Wisdom, +1 to Another Ability Score, Wandering Folk",
+        "traits": ""
+    },
+    {
+        "nombre": "Etherean",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/46170/34/340/340/638699917675520689.png",
+        "descripcion": "For many ethereans, the relative safety of the Ethereal Plane outweighs the richer experiences of the Material, but for those that do manage to cross that planar threshold, there is simply no comparison.",
+        "traits": "+2 Charisma, +1 to One Other Ability Score, Darkvision, Misty Sight, Veil Shift"
+    },
+    {
+        "nombre": "Geleton",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/46170/37/340/340/638699917681643598.png",
+        "descripcion": "Geletons are the living, symbiotic fusion of two semiconscious life forms: oozes and reanimated skeletons.",
+        "traits": "+2 Constitution, +1 to One Other Ability Score, Darkvision, Limited Blindsight, Symbiotic Fortitude, Wakeful"
+    },
+    {
+        "nombre": "Ankylier",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/359/340/340/639110972231144673.png",
+        "descripcion": "The Ankylier are a species of heavily armoured, herbivorous humanoids.",
+        "traits": "Musclebound, Clubbed Tail, Metalworker, Osteoderms"
+    },
+    {
+        "nombre": "Jeholrak",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/362/340/340/639110972234421959.png",
+        "descripcion": "The Jeholrak are small-statured, weedy creatures with a short, stout tail and three-clawed hands.",
+        "traits": "Power of Persuasion, Cutthroat Society, Subdue Beast"
+    },
+    {
+        "nombre": "Limukin",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/365/340/340/639110972238167074.png",
+        "descripcion": "The Limukin are a small, lean reptilian species of humanoids. They are remarkably gracile, and what they lack in strength and size, they make up for with speed.",
+        "traits": "Hunter-Gatherer, Envenomed Weapon, Watcher’s Eyes, Innate Toxicology"
+    },
+    {
+        "nombre": "Pluvenn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/368/340/340/639110972241756175.png",
+        "descripcion": "The Pluvenn are a society of raptorfolk, made from a collection of different species of raptors.",
+        "traits": "Razormaw, Grappleclaws, Nocturnal/Diurnal, Pneumatised and Feathered"
+    },
+    {
+        "nombre": "The Children of Seth",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/371/340/340/639110972246588931.png",
+        "descripcion": "The Children of Seth are tall humanoids with long arms, short legs, and membranous wings connecting from an elongate finger to their lean bodies.",
+        "traits": "Flight, Global Migrators, Verbal Culture, Well-Travelled"
+    },
+    {
+        "nombre": "The Manyhorn",
+        "imagen": "https://www.dndbeyond.com/avatars/thumbnails/55901/374/340/340/639110972251113080.png",
+        "descripcion": "The Manyhorn is a name given to the array of ceratopsian humanoids that have formed a cohesive society of multiple guilds.",
+        "traits": "Musclebound, Guild Connections, Head Crest, Horned Repose"
+    }
+]

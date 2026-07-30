@@ -1,0 +1,9 @@
+body{
+    background:
+        radial-gradient(circle at top,
+            #23233f 0%,
+            #11111c 40%,
+            #09090f 100%);
+
+    min-height:100vh;
+}
